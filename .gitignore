@@ -1,0 +1,23 @@
+# ─── ESP32 OLED Web Message Display ──────────────────────────────
+
+# Credentials (NEVER commit these)
+credentials.h
+
+# Arduino IDE build artifacts
+build/
+*.elf
+*.bin
+*.hex
+*.map
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
